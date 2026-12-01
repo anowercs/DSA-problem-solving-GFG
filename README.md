@@ -29,24 +29,24 @@ A structured 12-week learning roadmap covering essential Data Structures and Alg
 
 | Status | Class | Date | Topics & Important Keywords |
 |---|---|---|---|
-| ⬜ | 01 | 14 Nov 2026 (Sat) | **Time & Space Complexity:** Big-O, Big-Ω, Big-Θ, Best/Average/Worst Case, Auxiliary Space |
-| ⬜ | 02 | 15 Nov 2026 (Sun) | **Arrays – 1:** Traversal, Insertion, Deletion, Searching, Updating, Prefix Sum |
+| ✅ | 01 | 14 Nov 2026 (Sat) | **Time & Space Complexity:** Big-O, Big-Ω, Big-Θ, Best/Average/Worst Case, Auxiliary Space |
+| ✅ | 02 | 15 Nov 2026 (Sun) | **Arrays – 1:** Traversal, Insertion, Deletion, Searching, Updating, Prefix Sum |
 | 💬 | DS | TBD | **Doubt Session:** Complexity Analysis & Array Fundamentals |
 
 ### Week 2 (21–22 November 2026)
 
 | Status | Class | Date | Topics & Important Keywords |
 |---|---|---|---|
-| ⬜ | 03 | 21 Nov 2026 (Sat) | **Arrays – 2:** Two Pointers, Sliding Window, Kadane's Algorithm, Subarrays, 2D Arrays |
-| ⬜ | 04 | 22 Nov 2026 (Sun) | **Stack:** LIFO, Push, Pop, Peek, Monotonic Stack, Next Greater Element |
+| ✅ | 03 | 21 Nov 2026 (Sat) | **Arrays – 2:** Two Pointers, Sliding Window, Kadane's Algorithm, Subarrays, 2D Arrays |
+| ✅ | 04 | 22 Nov 2026 (Sun) | **Stack:** LIFO, Push, Pop, Peek, Monotonic Stack, Next Greater Element |
 | 💬 | DS | TBD | **Doubt Session:** Array Problems & Stack Operations |
 
 ### Week 3 (28–29 November 2026)
 
 | Status | Class | Date | Topics & Important Keywords |
 |---|---|---|---|
-| ⬜ | 05 | 28 Nov 2026 (Sat) | **Queues:** FIFO, Enqueue, Dequeue, Circular Queue, Deque, BFS Basics |
-| ⬜ | 06 | 29 Nov 2026 (Sun) | **Hashing – 1:** HashMap, HashSet, Hash Function, Frequency Counting, Collision |
+| ✅ | 05 | 28 Nov 2026 (Sat) | **Queues:** FIFO, Enqueue, Dequeue, Circular Queue, Deque, BFS Basics |
+| ✅ | 06 | 29 Nov 2026 (Sun) | **Hashing – 1:** HashMap, HashSet, Hash Function, Frequency Counting, Collision |
 | 💬 | DS | TBD | **Doubt Session:** Stack, Queue & Hashing Problems |
 
 ### Week 4 (5–6 December 2026)
