@@ -93,6 +93,66 @@ Find an index $i$ where the sum of elements strictly to its left equals the sum 
   * $PS = [\boxed{3}, \underline{4}, \underline{9}, \underline{16}, 18, 19, 20, 21, 24, 25]$
   * $SS = [25, \underline{22}, \underline{21}, \underline{16}, \underline{9}, \underline{7}, 6, 5, 4, 1]$
   * Comparisons $(ls, rs)$: $(0, 22), \ (3, 21), \ (4, 16), \ (9, 9)$
+
+# Finding Equilibrium Index (Prefix & Suffix Sum Approach)
+
+An **equilibrium index** (or pivot index) in an array is an index `i` such that the sum of elements strictly to its left equals the sum of elements strictly to its right.
+
+---
+
+## 📌 Example Input & Precomputed Arrays
+
+Given the input array:
+
+```text
+Index:   0   1   2   3   4   5   6   7   8   9
+arr   = [3,  1,  5,  7,  2,  1,  1,  1,  3,  1]
+```
+
+* **Prefix Sum (`PS`)**: Cumulative sum from left to right (`PS[i] = arr[0] + ... + arr[i]`).
+* **Suffix Sum (`SS`)**: Cumulative sum from right to left (`SS[i] = arr[i] + ... + arr[n-1]`).
+
+```text
+PS    = [3,  4,  9, 16, 18, 19, 20, 21, 24, 25]
+SS    = [25, 22, 21, 16,  9,  7,  6,  5,  4,  1]
+```
+
+---
+
+## 🧠 Core Logic
+
+At any index `i`:
+* **Left Sum (`ls`)**: Sum of elements before `i` $\rightarrow$ `PS[i - 1]` (or `0` when `i == 0`).
+* **Right Sum (`rs`)**: Sum of elements after `i` $\rightarrow$ `SS[i + 1]` (or `0` when `i == n - 1`).
+
+We check for the first index where **`ls == rs`**.
+
+---
+
+## 🔍 Step-by-Step Dry Run
+
+| Index `i` | `arr[i]` | Left Sum `ls` (`PS[i-1]`) | Right Sum `rs` (`SS[i+1]`) | Comparison `(ls, rs)` | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **`0`** | `3` | `0` *(no elements on left)* | `22` (`SS[1]`) | `(0, 22)` | ❌ Not equal |
+| **`1`** | `1` | `3` (`PS[0]`) | `21` (`SS[2]`) | `(3, 21)` | ❌ Not equal |
+| **`2`** | `5` | `4` (`PS[1]`) | `16` (`SS[3]`) | `(4, 16)` | ❌ Not equal |
+| **`3`** | `7` | `9` (`PS[2]`) | `9` (`SS[4]`) | **`(9, 9)`** | ✅ **Equilibrium Found!** |
+
+### Why It Stops at Index `3`
+At index `3` (`arr[3] = 7`):
+* **Left subarray:** `[3, 1, 5]` $\rightarrow$ Sum = **`9`** (`PS[2]`)
+* **Right subarray:** `[2, 1, 1, 1, 3, 1]` $\rightarrow$ Sum = **`9`** (`SS[4]`)
+
+Since `ls == rs`, the algorithm returns **`3`** and terminates early.
+
+---
+
+## ⏱️ Complexity Analysis
+
+* **Time Complexity:** $\mathcal{O}(n)$ — Single pass to build `PS`, single pass to build `SS`, and up to one pass to compare.
+* **Space Complexity:** $\mathcal{O}(n)$ — Extra space used to store the `PS` and `SS` arrays.
+
+    
 * **Core Logic (Java):**
 
 // Build ps[] and ss[] (prefix and suffix sums) beforehand
