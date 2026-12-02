@@ -94,13 +94,7 @@ Find an index $i$ where the sum of elements strictly to its left equals the sum 
   * $SS = [25, \underline{22}, \underline{21}, \underline{16}, \underline{9}, \underline{7}, 6, 5, 4, 1]$
   * Comparisons $(ls, rs)$: $(0, 22), \ (3, 21), \ (4, 16), \ (9, 9)$
 
-# Finding Equilibrium Index (Prefix & Suffix Sum Approach)
-
-An **equilibrium index** (or pivot index) in an array is an index `i` such that the sum of elements strictly to its left equals the sum of elements strictly to its right.
-
 ---
-
-## 📌 Example Input & Precomputed Arrays
 
 Given the input array:
 
