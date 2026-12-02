@@ -94,10 +94,9 @@ Find an index $i$ where the sum of elements strictly to its left equals the sum 
   * $SS = [25, \underline{22}, \underline{21}, \underline{16}, \underline{9}, \underline{7}, 6, 5, 4, 1]$
   * Comparisons $(ls, rs)$: $(0, 22), \ (3, 21), \ (4, 16), \ (9, 9)$
 * **Core Logic (Java):**
-  ```java
 
 // Build ps[] and ss[] (prefix and suffix sums) beforehand
-
+```java 
 for (int i = 0; i < n; i++) {
     int ls;   // left sum
     int rs;   // right sum
@@ -124,7 +123,9 @@ for (int i = 0; i < n; i++) {
 
 // No equilibrium index found
 return -1;
-  
+```
+
+  ```java  
   // Build ps[] and ss[]
   for (int i = 0; i < n; i++) {
       int ls = (i > 0) ? ps[i - 1] : 0;
