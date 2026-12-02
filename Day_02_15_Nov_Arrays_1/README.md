@@ -95,6 +95,36 @@ Find an index $i$ where the sum of elements strictly to its left equals the sum 
   * Comparisons $(ls, rs)$: $(0, 22), \ (3, 21), \ (4, 16), \ (9, 9)$
 * **Core Logic (Java):**
   ```java
+
+// Build ps[] and ss[] (prefix and suffix sums) beforehand
+
+for (int i = 0; i < n; i++) {
+    int ls;   // left sum
+    int rs;   // right sum
+
+    // Calculate left sum (sum of elements before index i)
+    if (i > 0) {
+        ls = ps[i - 1];   // use the prefix sum up to the previous index
+    } else {
+        ls = 0;           // no elements on the left side
+    }
+
+    // Calculate right sum (sum of elements after index i)
+    if (i < n - 1) {
+        rs = ss[i + 1];   // use the suffix sum starting from the next index
+    } else {
+        rs = 0;           // no elements on the right side
+    }
+
+    // Check if this index is an equilibrium point
+    if (ls == rs) {
+        return i;         // found the equilibrium index
+    }
+}
+
+// No equilibrium index found
+return -1;
+  
   // Build ps[] and ss[]
   for (int i = 0; i < n; i++) {
       int ls = (i > 0) ? ps[i - 1] : 0;
