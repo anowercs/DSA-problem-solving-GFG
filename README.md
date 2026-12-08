@@ -53,8 +53,8 @@ A structured 12-week learning roadmap covering essential Data Structures and Alg
 
 | Status | Class | Date | Topics & Important Keywords |
 |---|---|---|---|
-| ⬜ | 07 | 05 Dec 2026 (Sat) | **Hashing – 2 & Linked List – 1:** Hashing Applications, Singly Linked List, Nodes, Head, Tail, Traversal |
-| ⬜ | 08 | 06 Dec 2026 (Sun) | **Linked List – 2:** Doubly Linked List, Circular Linked List, Reversal, Cycle Detection, Fast & Slow Pointers |
+| ✅ | 07 | 05 Dec 2026 (Sat) | [**Hashing – 2:**](https://github.com/anowercs/DSA-problem-solving-GFG/tree/main/Day_07_05_Dec_Hashing_2) Hashing Applications, Singly Linked List, Nodes, Head, Tail, Traversal |
+| ✅ | 08 | 06 Dec 2026 (Sun) | [**Linked List – 1:**](https://github.com/anowercs/DSA-problem-solving-GFG/tree/main/Day_08_06_Dec_LinkedList_1) Doubly Linked List, Circular Linked List, Reversal, Cycle Detection, Fast & Slow Pointers |
 | 💬 | DS | TBD | **Doubt Session:** Hashing & Linked List Problems |
 
 ### Week 5 (12–13 December 2026)
