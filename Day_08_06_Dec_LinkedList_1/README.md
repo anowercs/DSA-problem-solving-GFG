@@ -47,6 +47,11 @@ class Node {
 
 ### A. Insert at Beginning (Head)
 * **Intuition (How to Remember):** **"Link first, then shift `head`."** Point `temp.next = head` *before* doing `head = temp`. If you move `head` first, you lose the rest of the list!
+* At first head is null, so when create a new node with a data its create seperately , then temp.next = head means temp.next point to null coz head is null, later on head = temp is point to head that value with temp.next null.
+
+
+
+  
 * **Dry Run (PDF Page 1–2):**
   * Initial: `head = NULL`
   * `insertAtBegin(10)`: `temp = [10 | NULL]` $\rightarrow$ `head -> 10 -> NULL`
