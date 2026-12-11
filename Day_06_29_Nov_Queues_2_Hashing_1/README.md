@@ -187,7 +187,7 @@ Bucket | Key-Value Pairs (Chaining)
 
 * **Formula:** $h(s) = \left(\sum_{i=0}^{n-1} (s[i] - \text{'a'} + 1) \times (i + 1)\right) \bmod 17$
 * **Dry Run (`s = "dbdac"`):**
-  * `'d'`(4)$\times 1 +$ `'b'`(2)$\times 2 +$ `'d'`(4)$\times 3 +$ `'a'`(1)$\times 4 +$ `'c'`(3)$\times 5$
+  * $\text{'d'}(4) \times 1 + \text{'b'}(2) \times 2 + \text{'d'}(4) \times 3 + \text{'a'}(1) \times 4 + \text{'c'}(3) \times 5$
   * $= (4 + 4 + 12 + 4 + 15) \bmod 17 = 39 \bmod 17 = \underline{5}$
 
 ### E. Desired Characteristics of a Good Hash Function
