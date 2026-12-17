@@ -61,8 +61,8 @@ A structured 12-week learning roadmap covering essential Data Structures and Alg
 
 | Status | Class | Date | Topics & Important Keywords |
 |---|---|---|---|
-| ⬜ | 09 | 12 Dec 2026 (Sat) | **Mathematics:** GCD, LCM, Prime Numbers, Sieve of Eratosthenes, Modular Arithmetic, Binary Exponentiation |
-| ⬜ | 10 | 13 Dec 2026 (Sun) | **Bit Manipulation:** AND, OR, XOR, NOT, Left/Right Shift, Set/Clear/Toggle Bits, Bitmasking |
+| ✅ | 09 | [12 Dec 2026 (Sat)](https://github.com/anowercs/DSA-problem-solving-GFG/tree/main/Day_09_12_Dec_Linked_Lists_2) | **Linked List 2:** Insert at Given Position,Reverse a LL, Remove Cycle in LL |
+| ✅ | 10 | [13 Dec 2026 (Sun)](https://github.com/anowercs/DSA-problem-solving-GFG/tree/main/Day_10_13_Dec_Linked_Lists_3_Maths_1) | **Maths, Bit Manipulation:** GCD, LCM, Prime Numbers, Sieve of Eratosthenes, AND, OR, XOR, NOT, Left/Right Shift, Set/Clear/Toggle Bits, Bitmasking |
 | 💬 | DS | TBD | **Doubt Session:** Mathematical & Bit Manipulation Problems |
 
 ### Week 6 (19–20 December 2026)
