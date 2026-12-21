@@ -62,15 +62,15 @@ A structured 12-week learning roadmap covering essential Data Structures and Alg
 | Status | Class | Date | Topics & Important Keywords |
 |---|---|---|---|
 | ✅ | 09 | [12 Dec 2026 (Sat)](https://github.com/anowercs/DSA-problem-solving-GFG/tree/main/Day_09_12_Dec_Linked_Lists_2) | **Linked List 2:** Insert at Given Position,Reverse a LL, Remove Cycle in LL |
-| ✅ | 10 | [13 Dec 2026 (Sun)](https://github.com/anowercs/DSA-problem-solving-GFG/tree/main/Day_10_13_Dec_Linked_Lists_3_Maths_1) | **Maths, Bit Manipulation:** GCD, LCM, Prime Numbers, Sieve of Eratosthenes, AND, OR, XOR, NOT, Left/Right Shift, Set/Clear/Toggle Bits, Bitmasking |
+| ✅ | 10 | [13 Dec 2026 (Sun)](https://github.com/anowercs/DSA-problem-solving-GFG/tree/main/Day_10_13_Dec_Linked_Lists_3_Maths_1) | **Maths :** GCD, LCM, Prime Numbers, Sieve of Eratosthenes |
 | 💬 | DS | TBD | **Doubt Session:** Mathematical & Bit Manipulation Problems |
 
 ### Week 6 (19–20 December 2026)
 
 | Status | Class | Date | Topics & Important Keywords |
 |---|---|---|---|
-| ⬜ | 11 | 19 Dec 2026 (Sat) | **Recursion & Backtracking – 1:** Base Case, Recursive Case, Call Stack, Recursion Tree, Subsets |
-| ⬜ | 12 | 20 Dec 2026 (Sun) | **Recursion & Backtracking – 2:** Permutations, Combinations, N-Queens, Maze Problems, Pruning |
+| ✅ | 11 | [19 Dec 2026 (Sat)](https://github.com/anowercs/DSA-problem-solving-GFG/tree/main/Day_11_19_Dec_Bit_manipulation) | **Bit Manipulation – 1:** Bit manipulation, 2's compliment, AND, OR, XOR, NOT, Left/Right Shift, Set/Clear/Toggle Bits, Bitmasking |
+| ✅ | 12 | [20 Dec 2026 (Sun)](https://github.com/anowercs/DSA-problem-solving-GFG/tree/main/Day_12_20_Dec_Bit_Manipulation_2) | **Bit Manipulation – 2:**  |
 | 💬 | DS | TBD | **Doubt Session:** Recursion & Backtracking Practice |
 
 ### Week 7 (26–27 December 2026)
