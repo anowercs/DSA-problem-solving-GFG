@@ -17,7 +17,7 @@ A detailed, revision-ready guide built directly from **`10_linked_lists_3_maths_
 | 5 | **GCD (Euclid's Algo)** | `gcd(a, b) = gcd(b, a % b)` until `b == 0` | $O(\log_2(\min(a, b)))$ | $O(1)$ |
 | 6 | **GCD of an Array** | Pairwise `ans = gcd(ans, arr[i])` | $O(n \log(\max(arr)))$ | $O(1)$ |
 | 7 | **LCM of Two Numbers** | $\text{lcm}(a, b) = \frac{a \times b}{\text{gcd}(a, b)}$ | $O(\log_2(\min(a, b)))$ | $O(1)$ |
-| 8 | **LCM of an Array** | Pairwise `ans = lcm(ans, a[i])` *(NOT $\frac{a \times b \times c}{\text{gcd}}$!)* | $O(n \log(\text{val}))$ | $O(1)$ |
+| 8 | **LCM of an Array** | Pairwise `ans = lcm(ans, a[i])` (**NOT** `(a × b × c) / gcd`!) | `O(n log(val))` | `O(1)` |
 
 ---
 
@@ -287,7 +287,7 @@ Whatever is still marked `true` at the end is a prime number!
     * `gcd(992, 236)` $\rightarrow$ `gcd(236, 48)` $\rightarrow$ `gcd(48, 44)` $\rightarrow$ `gcd(44, 4)` $\rightarrow$ `gcd(4, 0)` $\implies$ **`4`**
     * `gcd(1074, 98)` $\rightarrow$ `gcd(98, 94)` $\rightarrow$ `gcd(94, 4)` $\rightarrow$ `gcd(4, 2)` $\rightarrow$ `gcd(2, 0)` $\implies$ **`2`**
     * Works even if $a < b$: `gcd(20, 24)` $\rightarrow$ `gcd(24, 20)` $\rightarrow$ `gcd(20, 4)` $\rightarrow$ `gcd(4, 0)` $\implies$ **`4`**
-* **Complexity:** `TC = O(\log_2(\min(a, b)))`, `AS = O(1)` *(Even for $10^{18}$, it takes only $\approx 60\text{–}72$ steps!)*
+* **Complexity:** `TC = O(log₂(min(a, b)))`, `AS = O(1)` *(Even for `10^18`, it takes only ≈ 60–72 steps!)*
 
 #### 💻 Exact Code from PDF
 ```java
@@ -315,7 +315,8 @@ Euclid's trick says: **the GCD of two numbers doesn't change if you replace the 
 ### 📄 Exact PDF Notes & Dry Run
 * **Example from PDF:** `arr = [24, 32, 80, 12]`
   * `gcd(24, 32) = 8` $\rightarrow$ `gcd(8, 80) = 8` $\rightarrow$ `gcd(8, 12) = 4`.
-* **Complexity:** `TC = O(n \log(\text{max element}))`, `AS = O(1)`
+* **Complexity:** `TC = O(n log(max element))`, `AS = O(1)`
+
 
 #### 💻 Exact Java Code from PDF
 ```java
@@ -399,7 +400,7 @@ Never search for multiples manually when you already know Euclid's GCD!
   * $\text{lcm}(a, b) = \frac{a \times b}{\text{gcd}(a, b)}$ is **ONLY true for 2 elements**.
   * ❌ $\text{lcm}(a, b, c) \neq \frac{a \times b \times c}{\text{gcd}(a, b, c)}$
   * Always compute LCM **pairwise** across the array!
-* **Complexity:** `TC = O(n \log(\text{element}))`, `AS = O(1)`
+* **Complexity:** `TC = O(n log(element))`, `AS = O(1)`
 
 #### 💻 Exact Java Code from PDF
 ```java
