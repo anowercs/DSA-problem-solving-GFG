@@ -1,4 +1,4 @@
-# 🔗➕ 10. Linked Lists - 3 & Maths - 1 (Complete PDF Notes + Simple Explanations)
+# 10. Linked Lists - 3 & Maths - 1 (Complete PDF Notes + Simple Explanations)
 
 A detailed, revision-ready guide built directly from **`10_linked_lists_3_maths_1.pdf`**. Every topic contains:
 1. **📄 Exact PDF Data, Dry Runs & Code** (exact numbers, formulas, dry runs, and code from your notes).
