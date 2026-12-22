@@ -117,8 +117,43 @@ Why do computers use 2's complement? Because it lets the CPU do subtraction usin
   1. Look at the **leftmost bit (MSB)**.
   2. If it's `0`, just add the powers of 2 normally.
   3. If it's `1`, it's negative! Use the **Fast Shortcut** (keep everything up to the rightmost `1`, flip everything to its left), convert that to decimal, and put a `-` sign in front.
+  4. ## 🧠 The Shortcut Rule
 
----
+> **Move from right to left:**
+> 1. **Copy** all bits *until* you encounter the **first `1`** (keep that `1` as well).
+> 2. **Flip** all the remaining bits to the left (`0` $\rightarrow$ `1`, and `1` $\rightarrow$ `0`).
+
+*(Note: When converting a 2's complement number to decimal, only apply this shortcut if the leftmost bit (MSB) is `1`, meaning the number is negative. If the leftmost bit is `0`, the number is already positive!)*
+
+
+## 📝 Step-by-Step Examples
+
+### Example 1: `(1100110)₂`
+* **MSB is `1`** $\rightarrow$ Negative number.
+* **Scan right to left:**
+  * Copy up to the first `1`: **`10`**
+  * Remaining bits on the left: `11001` $\rightarrow$ Flip to **`00110`**
+* **Combine:** `00110` + `10` = **`0011010`**
+* **Decimal value:** $16 + 8 + 2 = 26 \implies \mathbf{-26}$
+
+
+
+### Example 2: `(111000)₂`
+* **MSB is `1`** $\rightarrow$ Negative number.
+* **Scan right to left:**
+  * Copy up to the first `1`: **`1000`**
+  * Remaining bits on the left: `11` $\rightarrow$ Flip to **`00`**
+* **Combine:** `00` + `1000` = **`001000`**
+* **Decimal value:** $8 \implies \mathbf{-8}$
+
+
+### Example 3: `(1000111)₂`
+* **MSB is `1`** $\rightarrow$ Negative number.
+* **Scan right to left:**
+  * Copy up to the first `1`: **`1`**
+  * Remaining bits on the left: `100011` $\rightarrow$ Flip to **`011100`**
+* **Combine:** `011100` + `1` = **`0111001`**
+* **Decimal value:** $32 + 16 + 8 + 1 = 57 \implies \mathbf{-57}$
 
 ## 3. Bitwise Operators (Pages 7–12)
 
