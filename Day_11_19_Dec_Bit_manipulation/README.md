@@ -1,4 +1,4 @@
-# ⚡ 11. Bit Manipulation - 1 (+ Clone Linked List) — Complete PDF Notes + Deep Explanations
+# 11. Bit Manipulation - 1 (+ Clone Linked List) — Complete PDF Notes + Deep Explanations
 
 A complete, nothing-missed revision guide built directly from **`11_bit_manipulation_1.pdf`** (Pages 1–15). Every topic contains:
 1. **📄 Exact PDF Data, Dry Runs & Code** (every example, number, shortcut, and note from the PDF).
@@ -168,8 +168,39 @@ Operators that work directly on individual bits: `&`, `|`, `^`, `>>`, `<<`, `~`.
   | 1 | 0 | 0 |
   | 1 | 1 | 1 |
 * **PDF Examples:**
-  * `23 & 27` $\rightarrow$ `010111 & 011011 = 010011` = **`19`**
-  * `23 & 27 & 6` $\rightarrow$ `010111 & 011011 & 000110 = 000010` = **`2`**
+
+```python
+a = 23
+b = 27
+c = a & b
+print(c)
+```
+
+---
+
+* **Example 1: `a & b`**
+
+```text
+23 -> 010111
+27 -> 011011
+      ------
+      010011 -> 19
+```
+
+---
+
+* **Example 2: `d = a & b & c`**
+
+`a = 23`, `b = 27`, `c = 6`
+
+```text
+   -> 0 1 0 1 1 1
+      0 1 1 0 1 1
+      0 0 0 1 1 0
+      -----------
+      0 0 0 0 1 0 -> 2
+```
+ 
 
 ### 2. Bitwise OR (`a | b`) — Binary Operator
 * **Rule:** `1` if **at least one** bit is `1`.
@@ -180,7 +211,35 @@ Operators that work directly on individual bits: `&`, `|`, `^`, `>>`, `<<`, `~`.
   | 1 | 0 | 1 |
   | 1 | 1 | 1 |
 * **PDF Example:**
-  * `18 | 3` $\rightarrow$ `010010 | 000011 = 010011` = **`19`**
+  
+```python
+a = 18
+b = 3
+c = a | b
+print(c)
+```
+
+* **Example 1: `a | b`**
+
+```text
+18 -> 0 1 0 0 1 0
+ 3 -> 0 0 0 0 1 1
+      -----------
+      0 1 0 0 1 1 -> 19
+```
+
+* **Example 2: `d = a | b | c`**
+
+`a = 18`, `b = 3`, `c = 7`
+
+```text
+   -> 0 1 0 0 1 0
+      0 0 0 0 1 1
+      0 0 0 1 1 1
+      -----------
+      0 1 0 1 1 1 -> 23
+```
+
 
 ### 3. Bitwise XOR (`a ^ b`) — Exclusive OR (Binary Operator)
 * **Rule:** `1` if bits are **different**, `0` if bits are the **same**.
@@ -195,8 +254,29 @@ Operators that work directly on individual bits: `&`, `|`, `^`, `>>`, `<<`, `~`.
   * **Odd** number of `1`s $\rightarrow$ **`1`**
   * **Even** number of `1`s $\rightarrow$ **`0`**
 * **PDF Examples:**
-  * `23 ^ 9` $\rightarrow$ `010111 ^ 001001 = 011110` = **`30`** *(Note: PDF had a small arithmetic typo writing `31`, exact value is `30`)*.
-  * `23 ^ 9 ^ 12 ^ 26` $\rightarrow$ `010111 ^ 001001 ^ 001100 ^ 011010 = 001000` = **`8`**
+  
+
+* **Example 1: `23 ^ 9`**
+
+```text
+23 -> 0 1 0 1 1 1
+ 9 -> 0 0 1 0 0 1
+      -----------
+      0 1 1 1 1 0 -> 30
+```
+
+*(Note: PDF had a small arithmetic typo writing `31`, exact value is `30`.)*
+
+* **Example 2: `23 ^ 9 ^ 12 ^ 26`**
+
+```text
+23 -> 0 1 0 1 1 1
+ 9 -> 0 0 1 0 0 1
+12 -> 0 0 1 1 0 0
+26 -> 0 1 1 0 1 0
+      -----------
+      0 0 1 0 0 0 -> 8
+```
 
 ### 4. Right Shift (`a >> b`)
 * **Formula:** $a \gg b = \lfloor \frac{a}{2^b} \rfloor$
