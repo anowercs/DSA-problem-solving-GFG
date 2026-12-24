@@ -388,9 +388,33 @@ In binary, every even number ends in `0`, and every odd number ends in `1`. Doin
 #### Method 2: Brian Kernighan's Algorithm (Optimal)
 * **Key Property:** `n & (n - 1)` **turns off (erases) the rightmost set bit** of `n`.
 * **Exact PDF Dry Run (`a = 22`):**
-  1. `22 & 21` $\rightarrow$ `010110 & 010101` = `010100` (`20`) $\rightarrow$ `ans = 1`
-  2. `20 & 19` $\rightarrow$ `010100 & 010011` = `010000` (`16`) $\rightarrow$ `ans = 2`
-  3. `16 & 15` $\rightarrow$ `010000 & 001111` = `000000` (`0`) $\rightarrow$ `ans = 3` $\rightarrow$ **Stop!**
+  1. `22 & 21` $\rightarrow$ `ans = 1`
+
+   ```text
+   22 -> 0 1 0 1 1 0
+   21 -> 0 1 0 1 0 1
+   (&)-> -----------
+         0 1 0 1 0 0 -> 20
+   ```
+
+2. `20 & 19` $\rightarrow$ `ans = 2`
+
+   ```text
+   20 -> 0 1 0 1 0 0
+   19 -> 0 1 0 0 1 1
+   (&)-> -----------
+         0 1 0 0 0 0 -> 16
+   ```
+
+3. `16 & 15` $\rightarrow$ `ans = 3` $\rightarrow$
+
+   ```text
+   16 -> 0 1 0 0 0 0
+   15 -> 0 0 1 1 1 1
+   (&)-> -----------
+         0 0 0 0 0 0 -> 0
+   ```
+
 * **Code:**
   ```java
   int ans = 0;
