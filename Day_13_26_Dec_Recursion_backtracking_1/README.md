@@ -528,7 +528,7 @@ class Solution:
 Even though the Take / Not Take recursion tree has **$2^n$ leaf nodes** (and $2^{n+1} - 1$ total nodes), they are **NOT** all in memory at the same time!
 - Recursion finishes one branch all the way to a leaf, pops those frames off the stack, and then reuses that stack memory for the next branch.
 - Therefore, for Power Set / Subsequences:
-  - **Time Complexity:** $O(n \cdot 2^n)$ (there are $2^n$ subsequences, and copying each string of length up to $n$ takes $O(n)$; sorting takes $O(n \cdot 2^n \log(2^n)) = O(n^2 \cdot 2^n)$).
+  - **Time Complexity:** $O(n \cdot 2^n)$ (there are $2^n$ subsequences, and copying each string of length up to $n$ takes $O(n)$; sorting takes $O(n \cdot 2^n \log(2^n))=O(n^2 \cdot 2^n)$).
   - **Auxiliary Call Stack Space:** **$O(n)$** (equal to the height of the recursion tree, NOT $O(2^n)$!).
 
 ---
