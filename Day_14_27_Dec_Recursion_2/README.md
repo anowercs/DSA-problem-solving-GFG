@@ -54,9 +54,12 @@ Total calls = 3 + 1 = 4 calls  ⟹  f(n) = n + 1
 
 ### Recurrence Relation
 
-$$
-T(n) = \begin{cases} 1 & \text{if } n = 0 \\ T(n-1) + 1 & \text{if } n > 0 \end{cases}
-$$
+```math
+T(n) = \begin{cases} 
+  1 & \qquad \text{if } n = 0 \\[12pt]
+  T(n-1) + 1 & \qquad \text{if } n > 0 
+\end{cases}
+```
 
 ### Substitution / Induction Method
 
