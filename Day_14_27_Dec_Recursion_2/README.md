@@ -138,9 +138,12 @@ void Test(int n) {                    // T(n)
 
 ### Recurrence Relation
 
-$$
-T(n) = \begin{cases} 1 & \text{if } n = 0 \\ T(n-1) + n & \text{if } n > 0 \end{cases}
-$$
+```math
+T(n) = \begin{cases} 
+  1 & \qquad \text{if } n = 0 \\[12pt]
+  T(n-1) + n & \qquad \text{if } n > 0 
+\end{cases}
+```
 
 ### Recursion Tree Method
 
